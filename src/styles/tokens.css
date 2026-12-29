@@ -1,0 +1,98 @@
+/* ==========================================================================
+   DESIGN TOKENS — Siddik M. Portfolio
+   Aesthetic: Obsidian & midnight navy, disciplined electric blue & cyan accents,
+   razor-thin borders, subtle selective glassmorphism.
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-base: #060911;
+  --bg-surface: #0a101d;
+  --bg-surface-2: #0e1526;
+  --bg-elevated: #121b30;
+  --bg-glass: rgba(10, 16, 29, 0.72);
+  --bg-glass-strong: rgba(8, 12, 22, 0.88);
+
+  /* Borders */
+  --border-subtle: rgba(148, 163, 184, 0.11);
+  --border-default: rgba(148, 163, 184, 0.17);
+  --border-hover: rgba(148, 163, 184, 0.3);
+  --border-accent: rgba(56, 189, 248, 0.38);
+
+  /* Brand Accents */
+  --accent-blue: #3b82f6;
+  --accent-blue-hover: #2563eb;
+  --accent-cyan: #22d3ee;
+  --accent-sky: #38bdf8;
+  --accent-glow-blue: rgba(59, 130, 246, 0.14);
+  --accent-glow-cyan: rgba(34, 211, 238, 0.1);
+
+  /* Typography Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-on-accent: #f8fafc;
+
+  /* Semantic Status */
+  --status-available: #34d399;
+  --status-available-bg: rgba(52, 211, 153, 0.1);
+  --status-available-border: rgba(52, 211, 153, 0.25);
+  --status-error: #f87171;
+  --status-error-bg: rgba(248, 113, 113, 0.08);
+  --status-warning: #fbbf24;
+  --status-warning-bg: rgba(251, 191, 36, 0.08);
+  --status-warning-border: rgba(251, 191, 36, 0.24);
+
+  /* Gradients */
+  --grad-accent: linear-gradient(135deg, #3b82f6 0%, #22d3ee 100%);
+  --grad-text: linear-gradient(135deg, #ffffff 0%, #cbd5e1 55%, #38bdf8 100%);
+  --grad-border: linear-gradient(135deg, rgba(59, 130, 246, 0.45), rgba(34, 211, 238, 0.15) 50%, rgba(148, 163, 184, 0.08));
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: clamp(1.75rem, 3vw, 2.35rem);
+  --text-4xl: clamp(2.15rem, 4vw, 3rem);
+  --text-hero: clamp(2.75rem, 6.2vw, 4.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --nav-height: 72px;
+  --section-py: clamp(4.5rem, 8vw, 7.25rem);
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 28px 64px -20px rgba(0, 0, 0, 0.72);
+  --shadow-accent: 0 8px 28px -8px rgba(59, 130, 246, 0.42);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast: 160ms;
+  --t-base: 260ms;
+  --t-slow: 560ms;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-nav: 50;
+  --z-drawer: 80;
+  --z-modal: 100;
+  --z-toast: 120;
+}
